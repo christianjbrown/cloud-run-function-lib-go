@@ -9,7 +9,7 @@ The bits every little [Cloud Run function](https://cloud.google.com/run) needs, 
 - 🧊 `Cache-Control`, `Surrogate-Control` and `Surrogate-Key` for the CDN
 - 📦 the same JSON envelope on every response, errors and panics included
 
-It's the Go twin of `cloud-run-function-lib-php`, and it answers with exactly the same envelope, so a page calling a function can't tell which language it's talking to.
+It's the Go twin of [cloud-run-function-lib-php](https://github.com/christianjbrown/cloud-run-function-lib-php), and it answers with exactly the same envelope, so a page calling a function can't tell which language it's talking to.
 
 ## 🚀 Using it
 
